@@ -5,7 +5,7 @@ View the App Demo [Credit Card App hosted on Heroku](https://credit-card.herokua
 Refer the below Stripe Testing credit card nos :
 
 4242424242424242
-4012888888881881	
+4012888888881881
 4000056655665556	
 5555555555554444	
 5200828282828210	
