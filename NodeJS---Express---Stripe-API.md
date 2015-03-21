@@ -16,4 +16,4 @@ Refer the below Stripe Testing credit card nos :
 
 5105105105105100
 
-[Stripe API Testing -](https://stripe.com/docs/testing)
+[Stripe API Testing](https://stripe.com/docs/testing)
